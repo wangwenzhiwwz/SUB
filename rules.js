@@ -33,6 +33,7 @@ window.clashRules = `
 
   # AI
   - DOMAIN-SUFFIX,ai,✨ AI
+  - DOMAIN-KEYWORD,anthropic,✨ AI
   - DOMAIN-KEYWORD,auth0,✨ AI
   - DOMAIN-KEYWORD,openai,✨ AI
   - DOMAIN-KEYWORD,chatgpt,✨ AI
