@@ -31,15 +31,17 @@ window.clashRules = `
   - DOMAIN-KEYWORD,googlevideo,📺 YouTube
   - DOMAIN-KEYWORD,youtube,📺 YouTube
 
-  # OpenAI
-  - DOMAIN-KEYWORD,auth0,🧸 OpenAI
-  - DOMAIN-KEYWORD,openai,🧸 OpenAI
-  - DOMAIN-KEYWORD,chatgpt,🧸 OpenAI
-  - DOMAIN-KEYWORD,oaistatic,🧸 OpenAI
-  - DOMAIN-KEYWORD,revenuecat,🧸 OpenAI
-  - DOMAIN-KEYWORD,gemini,🧸 OpenAI
-  - DOMAIN-KEYWORD,googleapis,🧸 OpenAI
-  - DOMAIN-SUFFIX,ai.com,🧸 OpenAI
+  # AI
+  - DOMAIN-SUFFIX,ai,✨ AI
+  - DOMAIN-KEYWORD,auth0,✨ AI
+  - DOMAIN-KEYWORD,openai,✨ AI
+  - DOMAIN-KEYWORD,chatgpt,✨ AI
+  - DOMAIN-KEYWORD,claude,✨ AI
+  - DOMAIN-KEYWORD,oaistatic,✨ AI
+  - DOMAIN-KEYWORD,revenuecat,✨ AI
+  - DOMAIN-KEYWORD,gemini,✨ AI
+  - DOMAIN-KEYWORD,googleapis,✨ AI
+  - DOMAIN-SUFFIX,ai.com,✨ AI
 
   # Apple
   - DOMAIN-KEYWORD,apple,🍎 苹果服务
