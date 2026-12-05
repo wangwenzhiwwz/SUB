@@ -63,7 +63,6 @@ window.clashRules = `
   - DOMAIN-SUFFIX,tw,🚀 节点选择
   - DOMAIN-SUFFIX,uk,🚀 节点选择
   - DOMAIN-SUFFIX,us,🚀 节点选择
-  - DOMAIN-KEYWORD,ip,🚀 节点选择
   - DOMAIN-KEYWORD,adguard,🚀 节点选择
   - DOMAIN-KEYWORD,amazon,🚀 节点选择
   - DOMAIN-KEYWORD,bing,🚀 节点选择
