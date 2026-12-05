@@ -152,6 +152,7 @@ window.clashRules = `
   - DOMAIN-KEYWORD,1688,🎯 全球直连
   - DOMAIN-KEYWORD,360buy,🎯 全球直连
   - DOMAIN-KEYWORD,ali,🎯 全球直连
+  - DOMAIN-KEYWORD,alipay,🎯 全球直连
   - DOMAIN-KEYWORD,amap,🎯 全球直连
   - DOMAIN-KEYWORD,baidu,🎯 全球直连
   - DOMAIN-KEYWORD,bili,🎯 全球直连
